@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* custom tweaks */
+body {
+  font-family: system-ui, sans-serif;
+}
